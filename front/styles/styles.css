@@ -1,0 +1,119 @@
+
+h1 {
+	padding-top: 1.5 em;
+	padding-bottom: 1em;
+	font-family: "Cinzel", serif;
+	font-size: 30px;
+	text-transform: uppercase;
+	letter-spacing: 3px;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+h2 {
+	padding-top: 1.5em;
+	padding-bottom: .5em;
+	font-family: "Cinzel", serif;
+	font-size: 24px;
+	color: #ff4500;
+	text-transform: uppercase;
+	letter-spacing: 3px;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.header-title {
+	font-family: "Cinzel", serif;
+	font-size: 36px;
+	color: #ff4500;
+	text-transform: uppercase;
+	letter-spacing: 3px;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+	text-decoration: none;
+}
+
+.movie-card {
+	position: relative;
+	overflow: hidden;
+	background-color: #1b1b1b;
+	border-radius: 8px;
+	border: none;
+	color: #fff;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+	transition: transform 0.3s ease;
+}
+
+.movie-card img {
+	width: 100%;
+	height: auto;
+	border-radius: 8px 8px 0 0;
+}
+
+.movie-card:hover {
+	transform: scale(1.1);
+}
+
+.movie-card .overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.8);
+	/* Fondo semitransparente en el hover */
+	opacity: 0;
+	transition: opacity 0.3s ease;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	border-radius: 8px;
+}
+
+.movie-card:hover .overlay {
+	opacity: 1;
+}
+
+.movie-title,
+.movie-rating {
+	text-align: center;
+	padding: 10px;
+}
+
+.movie-title {
+	font-size: 1.2em;
+	font-weight: bold;
+	background-color: rgba(0, 0, 0, 0.8);
+	color: #fff;
+}
+
+.movie-rating {
+	font-size: 1em;
+	background-color: rgba(0, 0, 0, 0.6);
+	color: #ffcc00;
+}
+
+.movie-info {
+	color: #f0f0f0;
+	padding: 10px 20px;
+	text-align: center;
+}
+
+.movie-info p {
+	margin: 5px 0;
+}
+
+.movie-card button {
+	background-color: #ffcc00;
+	color: black;
+	border: none;
+	padding: 8px 12px;
+	border-radius: 20px;
+	font-size: 0.9em;
+	cursor: pointer;
+	margin-top: 10px;
+}
+
+.movie-card button:hover {
+	background-color: #ffd633;
+}
+
